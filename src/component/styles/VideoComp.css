@@ -1,0 +1,36 @@
+*{
+            font-family: 'Lato', sans-serif;
+
+}
+.video-section{
+    width: 100%;
+    padding: 0px 200px;
+    height: 400px;
+    background-image: url(https://preview.themewagon.com/burnout/img/video-bg.jpg);
+    margin-top: 180px;
+    margin-bottom:30px;
+    background-position:center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-origin: border-box;
+    background-attachment: fixed;
+    text-align: center;
+    color: white;
+    text-shadow: 0px 0px 50px black;
+
+
+    h1{
+
+        padding-top: 80px;
+        padding-bottom: 10px;
+
+
+    }
+p{
+    font-size: 1.2rem;
+    padding: 15px 0px;
+}
+img{
+    padding-top: 20px;
+}
+}

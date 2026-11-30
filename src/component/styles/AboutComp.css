@@ -1,0 +1,96 @@
+.about-div{
+    width: 100%;
+    padding: 0px 200px;
+    height: 500px;
+     background-color: rgb(23, 115, 115);
+     background: url(https://preview.themewagon.com/burnout/img/para-01.jpg);
+     filter: opacity(0.8);
+     
+     background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+background-attachment:fixed;
+margin-bottom: 100px;
+
+}
+    .textdiv{
+        width: 100%;
+        height: auto;
+        display: flex;
+        text-align: center;
+        justify-content: center;
+        column-gap: 20px;
+        
+        
+        
+    }
+    .div-01{
+        width: 30%;
+        height: 500px;
+                padding: 20px;
+
+
+    }
+    .div-02{
+        width: 40%;
+        height: 500px;
+                        padding: 20px;
+
+div{
+    padding: 70px 40px;
+    text-align: start;
+    p{
+        padding: 10px 0px;
+        color: rgb(255, 255, 255);
+        text-shadow: 0px 0px 50px black;
+
+
+    }
+}
+    }
+    .div-03{
+        width: 30%;
+        height: 500px;
+                                padding: 20px;
+
+                    div{
+                         padding: 70px 10px;
+    text-align: start;
+    p{
+        padding: 10px 0px;
+        color: rgb(255, 255, 255);
+        text-shadow: 0px 0px 50px black;
+        
+    }
+    button{
+        padding: 10px;
+        border-radius: 20px;
+        border: 2px solid #0297FF;
+        font-size: 0.9rem;
+        background-color: #0297FF;
+        color: white;
+        font-weight: 700;
+        
+        
+    }
+                    }            
+
+
+    }
+    .about-text0{
+        p{
+            color: white;
+            font-size: 1.5rem;
+            position: relative;
+            top: 80px;
+                        text-shadow: 0px 0px 80px black;
+
+
+        }
+        h1{
+            font-size: 4rem;
+            color: white;
+            padding: 100px 40px;
+            text-shadow: 0px 0px 80px black;
+        }
+    }

@@ -1,0 +1,32 @@
+*{
+            font-family: 'Lato', sans-serif;
+
+    
+}
+section{
+    width: 100%;
+    height: 700px;
+background-image: url(https://preview.themewagon.com/burnout/img/1.jpg);
+background-position:center;
+background-repeat: no-repeat;
+background-size: cover;   
+display: flex;
+align-items: center;
+justify-content: center; 
+h1{
+    font-size: 3.5rem;
+color: white;
+    position: relative;
+    top: 200px;
+        font-weight:lighter;
+
+}
+}
+.herotext{
+    text-align: center;
+    width: 49%;
+    height: 400px;
+    text-transform: uppercase;
+    position: relative;
+    top: -100px;
+}

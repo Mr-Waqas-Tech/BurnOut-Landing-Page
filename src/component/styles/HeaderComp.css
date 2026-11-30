@@ -1,0 +1,49 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+header{
+ 
+    display: flex;
+    align-items: center;
+    padding: 15px 200px;
+    height:  90px;
+    width: 100%;
+    position: fixed;
+    z-index: 4;
+    background-color: white;
+        box-shadow: 0px 0px 6px black;
+
+    h1{
+        font-family: 'Lato', sans-serif;
+                    font-size: 1.8rem;
+                    text-transform: uppercase;
+
+    span{
+            color: #0297ff;
+
+    }
+  
+    }
+      nav{
+        width: 100%;
+        display: flex;
+        justify-content: end;
+        gap: 30px;
+        flex-direction: row;
+
+        a{
+            color: black;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: 500;
+        font-family: 'Lato', sans-serif;
+        }
+        a:hover{
+             color: #0297ff;
+           
+        }
+    }
+    
+}
