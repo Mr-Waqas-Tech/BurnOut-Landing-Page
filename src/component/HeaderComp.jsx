@@ -5,12 +5,12 @@ function HeaderComp() {
 <header>
   <h1>Burn<span>Out</span></h1>
   <nav>
-    <a href="">Home</a>
-    <a href="">Benefits</a>
-    <a href="">About</a>
-    <a href="">Blog</a>
-    <a href="">Image Gallery</a>
-    <a href="">Contact</a>
+    <a href="#home">Home</a>
+    <a href="#benefits">Benefits</a>
+    <a href="#about">About</a>
+    <a href="#blog">Blog</a>
+    <a href="#imagegallery">Image Gallery</a>
+    <a href="#contact">Contact</a>
   </nav>
 </header>
 </>

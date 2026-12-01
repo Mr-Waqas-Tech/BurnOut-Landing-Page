@@ -2,7 +2,7 @@ import "./styles/AboutComp.css"
 const AboutComp = () => {
   return (
     <>
-      <div className="about-div">
+      <div className="about-div" id="about">
         <div className="textdiv">
           <div className="div-01">
             <div className="about-text0">

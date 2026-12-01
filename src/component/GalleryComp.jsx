@@ -2,7 +2,7 @@ import "./styles/GalleryComp.css"
 const GalleryComp = () => {
   return (
      <>
-    <div className="blog-section">
+    <div className="blog-section" id="imagegallery">
         <p>Stroy Through Images</p>
         <h1>Fitness Image Gallery</h1>
         <div className="flex-div">

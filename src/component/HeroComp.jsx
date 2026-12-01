@@ -2,7 +2,7 @@ import "./styles/HeroComp.css"
 const HeroComp = () => {
   return (
     <>
-    <section>
+    <section id="home">
       <div className="herotext">
       <h1>It is health that is real wealth and not pieces of gold and silver</h1>
 

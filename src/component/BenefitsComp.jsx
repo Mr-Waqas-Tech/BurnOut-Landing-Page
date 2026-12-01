@@ -3,7 +3,7 @@ import "./styles/BenefitsComp.css"
 const BenefitsComp = () => {
   return (
     <>
-      <div className="benefit-section">
+      <div className="benefit-section" id="benefits">
         <div className="benefit-text">
           <p>Benefits of Exercise</p>
           <h1>To enjoy the glow of good health, you must exercise</h1>

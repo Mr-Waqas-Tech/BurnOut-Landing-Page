@@ -2,7 +2,7 @@ import "./styles/ContactComp.css"
 const ContactComp = () => {
   return (
     <>
-    <div className="contact-form">
+    <div className="contact-form" id="contact">
      <h1>Get in Touch</h1>
      <p>Our work is the presentation of our capabilities.</p>
      <form >

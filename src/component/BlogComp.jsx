@@ -2,7 +2,7 @@ import "./styles/BlogComp.css"
 const BlogComp = () => {
   return (
     <>
-    <div className="blog-section">
+    <div className="blog-section" id="blog">
         <p>Get Tips and Tricks</p>
         <h1>Our Blog</h1>
         <div className="flex-div">
